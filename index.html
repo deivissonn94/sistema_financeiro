@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Financeiro</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="node_modules/chart.js/dist/chart.umd.js"></script>
+
+    <script src="js/dashboard.js" defer></script>
+
+</head>
+<body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>Meu Financeiro</h2>
+
+            <nav>
+                <a href="#" class="ativo">Dashboard</a>
+                <a href="#">Receitas</a>
+                <a href="#">Despesas</a>
+                <a href="#">Categorias</a>
+                <a href="#">Contas</a>
+                <a href="#">Cartões</a>
+                <a href="#">Relatórios</a>
+            </nav>
+        </aside>
+
+        <main class="container">
+
+            <header class="cabecalho">
+                <h2>Visão geral</h2>
+                <p>Bem-vindo ao seu controle financeiro!</p>
+            </header>
+
+            <section class="cards">
+                <div class="card">
+                    <h3>Saldo atual</h3>
+                    <p class="valor-saldo">R$ 0,00</p>
+                    
+                </div>
+
+                <div class="card">
+                    <h3>Receitas</h3>
+                    <p class="valor-receita">R$ 0,00</p>
+                </div>
+
+                <div class="card">
+                    <h3>Despesas</h3>
+                    <p class="valor-despesa">R$ 0,00</p>
+                </div>
+
+                
+            </section>
+            
+            <section class="graficos-dashboard">
+
+                <div class="card-grafico">
+                    <h3>Evolução do saldo</h3>
+
+                    <canvas id="graficoSaldo"></canvas>
+                </div>
+
+                <div class="card-grafico">
+                    <h3>Receitas por mês</h3>
+                    <canvas id="graficoReceitas"></canvas>
+                </div>
+
+                <div class="card-grafico">
+                    <h3>Despesas por categoria</h3>
+                    <canvas id="graficoDespesas"></canvas>
+                </div>
+ 
+
+            </section>
+
+            <div class="acoes-dashboard">
+
+                    <button id="btnAtualizar" class="btn-principal">
+                        Atualizar 
+                    </button>
+                </div>
+
+        </main>
+
+    </div>
+
+    
+</body>
+</html>

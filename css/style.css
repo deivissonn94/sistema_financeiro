@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.cabecalho {
+    margin-bottom: 30px;
+}
+
+.cabecalho h2 {
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.cabecalho p {
+    font-size: 15px;
+    color: #64748b;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 26px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.valor-saldo {
+    color: #2563eb !important;
+}
+
+.valor-receita {
+    color: #16a34a !important;
+}
+
+.valor-despesa {
+    color: #dc2626 !important;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 25px 20px;
+    flex-shrink: 0;
+}
+
+.container {
+    flex: 1;
+    margin: 30px;
+    max-width: none;
+}
+
+
+.sidebar h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+    background-color: #334155;
+    color: #ffffff;
+}
+
+.sidebar nav a.ativo {
+    background-color: #334155;
+    color: #ffffff;
+}
+
+.card {
+    border-left: 5px solid #2563eb;
+}
+
+.card:nth-child(2) {
+    border-left-color: #16a34a;
+}
+
+.card:nth-child(3) {
+    border-left-color: #dc2626;
+}
+
+.card {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.acoes-dashboard {
+    margin-top: 25px;
+}
+
+.btn-principal {
+    background-color: #334155;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+.btn-principal:hover {
+    background-color: #475569;
+}
+
+.graficos-dashboard {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.card-grafico {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-grafico h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.card-grafico canvas {
+    width: 100% !important;
+    height: 300px !important;
+}
