@@ -70,7 +70,15 @@ function atualizarSaldo(){
 
 function atualizarGrafico (){
 
+    dadosSaldo.datasets[0].data = [1500, 1800, 2000, 2300, 2500, 3000];
+
+    dadosReceitas.datasets[0].data =  [2800, 3500, 3100, 4200, 3900, 5000];
+
+    dadosDespesas.datasets[0].data = [950, 500, 1400, 350, 600, 450];
+
     graficoEvolucao.update();
+    graficoReceitasMes.update();
+    graficoDespesasCategoria.update();
 }
 
 
@@ -104,11 +112,35 @@ function atualizarGrafico (){
 
         }
 
+        const dadosReceitas = {
+
+            labels:["Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"],
+
+            datasets:[{
+                label: "Receitas",
+                data: [2500, 3200, 2800, 4000, 3500, 4500]
+            }]
+        }
+
+        const dadosDespesas = {
+
+            labels:["Alimentação", "Transporte", "Moradia", "Saúde", "Lazer", "Educação"],
+
+            datasets:[{
+                label:"Despesas",
+                data: [800, 350, 1200, 250, 400, 300]
+            }]
+        }
+
     // ------------------------------------------
     
     // ------------------------------------------
     // GRÁFICO DE EVOLUÇÃO DO SALDO
     // ------------------------------------------
         const graficoEvolucao = new Chart(graficoSaldo,{type: "line",data:dadosSaldo});
+
+        const graficoReceitasMes = new Chart(graficoReceitas,{type: "line",data:dadosReceitas});
+
+        const graficoDespesasCategoria = new Chart(graficoDespesas,{type:"bar",data:dadosDespesas});
     // ------------------------------------------
 // ==========================================

@@ -189,3 +189,102 @@ body {
     width: 100% !important;
     height: 300px !important;
 }
+
+
+/* FORMULÁRIO DE LANÇAMENTOS */
+
+.formulario-lancamento {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.formulario-lancamento h3 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.formulario-lancamento label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.formulario-lancamento input,
+.formulario-lancamento select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+.formulario-lancamento input:focus {
+    outline: none;
+    border-color: #334155;
+}
+
+.formulario-lancamento input[type="date"] {
+    width: 250px;
+}
+
+/* HISTÓRICO DE LANÇAMENTOS */
+
+.historico-lancamentos {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.historico-lancamentos h3 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.historico-lancamentos table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.historico-lancamentos th,
+.historico-lancamentos td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* BOTÕES DO HISTÓRICO */
+
+.btn-editar,
+.btn-excluir {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+.btn-editar {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.btn-excluir {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.btn-editar:hover {
+    background-color: #bfdbfe;
+}
+
+.btn-excluir:hover {
+    background-color: #fecaca;
+}
